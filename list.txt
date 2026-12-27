@@ -2,6 +2,12 @@
 ||cloudengines.com^
 ||cynet.com^
 
+! --- Fire OS OTA / aggiornamenti Amazon (mantis) ---
+||softwareupdates.amazon.com^
+||amzdigitaldownloads.edgesuite.net^
+||updates.amazon.com^
+||d1s31zyz7dcc2d.cloudfront.net^
+||prod.ota-cloudfront.net^
+
 #0.0.0.0 service.pogoplug.com
-#0.0.0.0 secure.pogoplug.com
 #0.0.0.0 secure.pogoplug.com
